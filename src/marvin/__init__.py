@@ -38,6 +38,12 @@ from marvin.fns.fn import fn
 from marvin.fns.say import say, say_async
 from marvin.fns.summarize import summarize, summarize_async
 from marvin.fns.plan import plan, plan_async
+from marvin.fns.concepts import (
+    Concept,
+    ConceptExtractionConfig,
+    extract_concepts,
+    extract_concepts_async,
+)
 
 # Initialize the database on import
 from marvin.database import ensure_db_tables_exist
@@ -48,6 +54,8 @@ __version__ = _version("marvin")
 
 __all__ = [
     "Agent",
+    "Concept",
+    "ConceptExtractionConfig",
     "Memory",
     "Team",
     "Swarm",
@@ -60,6 +68,8 @@ __all__ = [
     "defaults",
     "extract",
     "extract_async",
+    "extract_concepts",
+    "extract_concepts_async",
     "fn",
     "generate",
     "generate_async",
